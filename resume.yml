@@ -2,11 +2,8 @@
 contact:
   name: Samuel E. Giddins
   address:
-    street: "1 Polk Street #407"
     city: San Francisco
     state: California
-    zip: "94102"
-  phone: "+1 (917) 887 - 3993"
   website: segiddins.me
   email: segiddins@segiddins.me
 # profile: >-

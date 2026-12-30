@@ -64,28 +64,26 @@ class Resume
   end
 
   class Contact
-    attr_accessor :name, :phone, :website, :email, :address
+    attr_accessor :name, :website, :email, :address
     def initialize(hash = {})
-      %w{name phone website email}.each do |key|
+      %w{name website email}.each do |key|
         self.send("#{key}=", hash[key])
       end
       self.address = Address.new(hash['address'])
     end
 
     class Address
-      attr_accessor :street, :city, :state, :zip
+      attr_accessor :city, :state
       def initialize(hash = {})
-        %w{street city state zip}.each do |key|
+        %w{city state}.each do |key|
           self.send("#{key}=", hash[key])
         end
       end
 
       def to_h
         {
-          street: street,
           city: city,
           state: state,
-          zip: zip,
         }
       end
     end
@@ -94,7 +92,6 @@ class Resume
       {
         name: name,
         address: address.to_h,
-        phone: phone,
         website: website,
         email: email,
       }

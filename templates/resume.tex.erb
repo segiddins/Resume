@@ -55,9 +55,8 @@
 \begin{center}
 {\LARGE \textbf{<%= contact.name %>}}
 
-<%= contact.address.street %>, <%= contact.address.city %>, <%= contact.address.state.to_s %> <%= contact.address.zip %>
+<%= contact.address.city %>, <%= contact.address.state.to_s %>
 \ \ \textbullet
-\ \ <%= contact.phone %>\ \ \textbullet
 \ \ \href{mailto:<%= contact.email %>}{<%= contact.email %>}
 \comment{
 	\ \ \textbullet
