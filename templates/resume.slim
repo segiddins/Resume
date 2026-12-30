@@ -1,11 +1,8 @@
 .resume
     h2.name = contact.name
     .contact
-        span.street = contact.address.street
         span.city = contact.address.city
         span.state = contact.address.state
-        span.zip = contact.address.zip
-        span.phone = contact.phone
         span.email
             a href="mailto:#{contact.email}" = contact.email
         span.website
